@@ -5,13 +5,24 @@ Sou desenvolvedor web em São Paulo e desenvolvo projetos sob a marca **Felipe L
 
 Meu foco atual é conectar **interface, dados e funcionamento real** — construindo, testando e aprimorando os projetos a partir do uso.
 
-## Projetos em destaque
+## Produtos e projetos em destaque
 
-### Aura Pilates | Interface e presença digital
-Site institucional para um estúdio de Pilates no Itaim Paulista, São Paulo. Representa minha evolução na construção de interfaces e na apresentação de serviços com identidade própria.
+| Produto | Área | Estágio |
+| --- | --- | --- |
+| [**GIROVI**](./projetos/girovi.md) | Android · Logística · Dados | Piloto |
+| [**Radar de Leads**](./projetos/radar-de-leads.md) | API · Dados geográficos · CRM | Aplicação autoral |
 
-**Tecnologias do projeto:** React, TypeScript e Tailwind CSS.  
-O código permanece privado; este perfil apresenta o projeto sem expor seus arquivos.
+
+### GIROVI | Aplicativo Android para logística de entregas
+
+Produto autoral em piloto, criado para simplificar a rotina de entregadores: importação de CSV, organização de paradas, revisão de endereços, navegação via Google Maps e registro de entregas.
+
+- Persistência local com **SQLite** e retomada da jornada.
+- Tratamento de endereços inconsistentes sem dar baixa indevida.
+- Validação de atualização do aplicativo e continuidade dos dados.
+- Testes em Android 8 e distribuição piloto por APK assinado.
+
+[Estudo de caso técnico](./projetos/girovi.md) · Código operacional privado.
 
 ### Radar de Leads | Prospecção e organização comercial
 Aplicação para descobrir empresas de diferentes nichos, organizar contatos e acompanhar o trabalho comercial.
@@ -27,6 +38,12 @@ Aplicação para descobrir empresas de diferentes nichos, organizar contatos e a
 **Evolução:** primeira versão funcional → testes de uso e API → melhorias no painel → ampliação da descoberta de empresas com DuckDB e Overture → refinamento do fluxo comercial.
 
 [Conheça o estudo de caso](./projetos/radar-de-leads.md)
+
+### Aura Pilates | Interface e presença digital
+Site institucional para um estúdio de Pilates no Itaim Paulista, São Paulo. Representa minha evolução na construção de interfaces e na apresentação de serviços com identidade própria.
+
+**Tecnologias do projeto:** React, TypeScript e Tailwind CSS.  
+O código permanece privado; este perfil apresenta o projeto sem expor seus arquivos.
 
 ### Felipe Lima Digital | Portfólio e identidade profissional
 Projeto que reúne minha apresentação profissional e a evolução da interface, da comunicação dos serviços e da experiência de navegação.
