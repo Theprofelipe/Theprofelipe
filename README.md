@@ -11,6 +11,7 @@ Meu foco atual é conectar **interface, dados e funcionamento real** — constru
 | --- | --- | --- |
 | [**GIROVI**](./projetos/girovi.md) | Android · Logística · Dados | Piloto |
 | [**Radar de Leads**](./projetos/radar-de-leads.md) | API · Dados geográficos · CRM | Aplicação autoral |
+| [**NÍTIDO**](./projetos/nitido.md) | Web · Gestão comercial · Estoque e finanças | Homologação |
 
 
 ### GIROVI | Aplicativo Android para logística de entregas
@@ -38,6 +39,16 @@ Aplicação para descobrir empresas de diferentes nichos, organizar contatos e a
 **Evolução:** primeira versão funcional → testes de uso e API → melhorias no painel → ampliação da descoberta de empresas com DuckDB e Overture → refinamento do fluxo comercial.
 
 [Conheça o estudo de caso](./projetos/radar-de-leads.md)
+
+### NÍTIDO | Sistema de Gestão Comercial
+
+Plataforma web que centraliza estoque, vendas, cadastro de clientes, controle de crédito e relatórios financeiros para pequenos e médios estabelecimentos.
+
+- Interface responsiva com **Next.js, React e TypeScript**.
+- Operações transacionais em **PostgreSQL**, com prevenção de duplicidade em reenvios.
+- Homologação local de vendas, estoque, recebimentos e relatórios com dados fictícios.
+
+[Conheça o estudo de caso](./projetos/nitido.md)
 
 ### Aura Pilates | Interface e presença digital
 Site institucional para um estúdio de Pilates no Itaim Paulista, São Paulo. Representa minha evolução na construção de interfaces e na apresentação de serviços com identidade própria.
